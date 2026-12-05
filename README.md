@@ -80,3 +80,12 @@ python3 -m PyInstaller --name Samba-Patcher --windowed --collect-all tkinterdnd2
 - `tests/test_patch.py` patches all three DOLs and checks the result
 
 Boot-tested in Dolphin on all three releases (GC pad: A, stick pointer, hook running each frame).
+
+Copyright (c) 2026 quatric
+
+
+---
+
+## Contact
+
+- Discord: https://discord.gg/GDsUqK498S
